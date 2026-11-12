@@ -1,0 +1,79 @@
+table,row,column,kind,printed,published,generated,diff
+Table 3,Month 1,Personnel dispensing time min before ADC (min),drawn,49.52,49.52,49.51565493004595,4.35e-03
+Table 3,Month 1,Personnel dispensing time min after ADC (min),drawn,25.43,25.43,25.430265495923035,-2.65e-04
+Table 3,Month 1,Distribution difference (min),difference,24.09,24.09,24.090000000000003,-3.55e-15
+Table 3,Month 2,Personnel dispensing time min before ADC (min),drawn,51.24,51.24,51.24417749273361,-4.18e-03
+Table 3,Month 2,Personnel dispensing time min after ADC (min),drawn,23.88,23.88,23.88000667061767,-6.67e-06
+Table 3,Month 2,Distribution difference (min),difference,27.36,27.36,27.360000000000003,-3.55e-15
+Table 3,Month 3,Personnel dispensing time min before ADC (min),drawn,50.59,50.59,50.58801639893807,1.98e-03
+Table 3,Month 3,Personnel dispensing time min after ADC (min),drawn,23.8,23.8,23.803721311939732,-3.72e-03
+Table 3,Month 3,Distribution difference (min),difference,26.79,26.79,26.790000000000003,-3.55e-15
+Table 3,Month 4,Personnel dispensing time min before ADC (min),drawn,50.19,50.19,50.18801002609497,1.99e-03
+Table 3,Month 4,Personnel dispensing time min after ADC (min),drawn,23.81,23.81,23.807670168555568,2.33e-03
+Table 3,Month 4,Distribution difference (min),difference,26.38,26.38,26.38,0
+Table 3,Month 5,Personnel dispensing time min before ADC (min),drawn,48.86,48.86,48.86009049483117,-9.05e-05
+Table 3,Month 5,Personnel dispensing time min after ADC (min),drawn,24.11,24.11,24.109764501320825,2.35e-04
+Table 3,Month 5,Distribution difference (min),difference,24.75,24.75,24.75,0
+Table 3,Month 6,Personnel dispensing time min before ADC (min),drawn,48.86,48.86,48.86001813451247,-1.81e-05
+Table 3,Month 6,Personnel dispensing time min after ADC (min),drawn,24.66,24.66,24.661049973002577,-1.05e-03
+Table 3,Month 6,Distribution difference (min),difference,24.2,24.2,24.2,0
+Table 3,Month 7,Personnel dispensing time min before ADC (min),drawn,48.57,48.57,48.56628541000846,3.71e-03
+Table 3,Month 7,Personnel dispensing time min after ADC (min),drawn,24.43,24.43,24.429021440527272,9.79e-04
+Table 3,Month 7,Distribution difference (min),difference,24.14,24.14,24.14,0
+Table 3,Month 8,Personnel dispensing time min before ADC (min),drawn,50.99,50.99,50.990563010828666,-5.63e-04
+Table 3,Month 8,Personnel dispensing time min after ADC (min),drawn,24.08,24.08,24.077231744417087,2.77e-03
+Table 3,Month 8,Distribution difference (min),difference,26.91,26.91,26.910000000000004,-3.55e-15
+Table 3,Month 9,Personnel dispensing time min before ADC (min),drawn,50.2,50.2,50.19537960873349,4.62e-03
+Table 3,Month 9,Personnel dispensing time min after ADC (min),drawn,24.88,24.88,24.87879113072793,1.21e-03
+Table 3,Month 9,Distribution difference (min),difference,25.32,25.32,25.320000000000004,-3.55e-15
+Table 3,Month 10,Personnel dispensing time min before ADC (min),drawn,50.52,50.52,50.516252306892,3.75e-03
+Table 3,Month 10,Personnel dispensing time min after ADC (min),drawn,23.7,23.7,23.697893545552088,2.11e-03
+Table 3,Month 10,Distribution difference (min),difference,26.82,26.82,26.820000000000004,-3.55e-15
+Table 3,Month 11,Personnel dispensing time min before ADC (min),drawn,48.45,48.45,48.45378805639127,-3.79e-03
+Table 3,Month 11,Personnel dispensing time min after ADC (min),drawn,24.08,24.08,24.079520515260025,4.79e-04
+Table 3,Month 11,Distribution difference (min),difference,24.37,24.37,24.370000000000005,-3.55e-15
+Table 3,Month 12,Personnel dispensing time min before ADC (min),drawn,51.3,51.3,51.30176412998984,-1.76e-03
+Table 3,Month 12,Personnel dispensing time min after ADC (min),drawn,24.27,24.27,24.26506350215621,4.94e-03
+Table 3,Month 12,Distribution difference (min),difference,27.03,27.03,27.029999999999998,3.55e-15
+Table 3,Average time,Personnel dispensing time min before ADC (min),average,49.94,49.94,49.94,0
+Table 3,Average time,Personnel dispensing time min after ADC (min),average,24.26,24.26,24.26,0
+Table 3,Average time,Distribution difference (min),average,25.68,25.68,25.679999999999996,3.55e-15
+Table 5,Month 1,Nursing cost before ADC,drawn,"63,294.96",63294.96,63294.963286697304,-3.29e-03
+Table 5,Month 1,Nursing cost after ADC,drawn,"57,289.45",57289.45,57289.44929755382,7.02e-04
+Table 5,Month 1,Monthly savings,difference,"6,005.51",6005.51,6005.510000000002,-1.82e-12
+Table 5,Month 2,Nursing cost before ADC,drawn,"64,447.31",64447.31,64447.31166182241,-1.66e-03
+Table 5,Month 2,Nursing cost after ADC,drawn,"56,359.29",56359.29,56359.2940023706,-4.00e-03
+Table 5,Month 2,Monthly savings,difference,"8,088.02",8088.02,8088.019999999997,3.64e-12
+Table 5,Month 3,Nursing cost before ADC,drawn,"64,009.87",64009.87,64009.87093262539,-9.33e-04
+Table 5,Month 3,Nursing cost after ADC,drawn,"56,313.52",56313.52,56313.52278716384,-2.79e-03
+Table 5,Month 3,Monthly savings,difference,"7,696.35",7696.35,7696.350000000006,-5.46e-12
+Table 5,Month 4,Nursing cost before ADC,drawn,"63,743.20",63743.2,63743.20001739665,-1.74e-05
+Table 5,Month 4,Nursing cost after ADC,drawn,"56,315.89",56315.89,56315.89210113334,-2.10e-03
+Table 5,Month 4,Monthly savings,difference,"7,427.31",7427.31,7427.309999999998,2.73e-12
+Table 5,Month 5,Nursing cost before ADC,drawn,"62,857.92",62857.92,62857.92032988745,-3.30e-04
+Table 5,Month 5,Nursing cost after ADC,drawn,"56,497.15",56497.15,56497.148700792495,1.30e-03
+Table 5,Month 5,Monthly savings,difference,"6,360.77",6360.77,6360.769999999997,3.64e-12
+Table 5,Month 6,Nursing cost before ADC,drawn,"62,857.87",62857.87,62857.87208967498,-2.09e-03
+Table 5,Month 6,Nursing cost after ADC,drawn,"56,827.92",56827.92,56827.91998380155,1.62e-05
+Table 5,Month 6,Monthly savings,difference,"6,029.95",6029.95,6029.950000000004,-4.55e-12
+Table 5,Month 7,Nursing cost before ADC,drawn,"62,662.05",62662.05,62662.05027333897,-2.73e-04
+Table 5,Month 7,Nursing cost after ADC,drawn,"56,688.70",56688.7,56688.702864316365,-2.86e-03
+Table 5,Month 7,Monthly savings,difference,"5,973.35",5973.35,5973.350000000006,-5.46e-12
+Table 5,Month 8,Nursing cost before ADC,drawn,"64,278.24",64278.24,64278.23534055245,4.66e-03
+Table 5,Month 8,Nursing cost after ADC,drawn,"56,477.63",56477.63,56477.629046650254,9.53e-04
+Table 5,Month 8,Monthly savings,difference,"7,800.61",7800.61,7800.610000000001,-9.09e-13
+Table 5,Month 9,Nursing cost before ADC,drawn,"63,748.11",63748.11,63748.113072488995,-3.07e-03
+Table 5,Month 9,Nursing cost after ADC,drawn,"56,958.56",56958.56,56958.56467843676,-4.68e-03
+Table 5,Month 9,Monthly savings,difference,"6,789.55",6789.55,6789.550000000003,-2.73e-12
+Table 5,Month 10,Nursing cost before ADC,drawn,"63,962.03",63962.03,63962.028204594666,1.80e-03
+Table 5,Month 10,Nursing cost after ADC,drawn,"56,250.03",56250.03,56250.02612733125,3.87e-03
+Table 5,Month 10,Monthly savings,difference,"7,712.00",7712.0,7712.0,0
+Table 5,Month 11,Nursing cost before ADC,drawn,"62,587.05",62587.05,62587.05203759418,-2.04e-03
+Table 5,Month 11,Nursing cost after ADC,drawn,"56,479.00",56479.0,56479.002309156014,-2.31e-03
+Table 5,Month 11,Monthly savings,difference,"6,108.05",6108.05,6108.050000000003,-2.73e-12
+Table 5,Month 12,Nursing cost before ADC,drawn,"64,485.70",64485.7,64485.702753326565,-2.75e-03
+Table 5,Month 12,Nursing cost after ADC,drawn,"56,590.33",56590.33,56590.32810129373,1.90e-03
+Table 5,Month 12,Monthly savings,difference,"7,895.37",7895.37,7895.369999999995,4.55e-12
+Table 5,Salary of ER nurse (monthly) - Average cost,Nursing cost before ADC,average,"$63,577.86",63577.86,63577.859999999986,1.46e-11
+Table 5,Salary of ER nurse (monthly) - Average cost,Nursing cost after ADC,average,"$56,587.29",56587.29,56587.29,0
+Table 5,Salary of ER nurse (monthly) - Average cost,Monthly savings,average,"$6,990.57",6990.57,6990.57,0
